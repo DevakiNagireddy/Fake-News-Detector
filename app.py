@@ -10,11 +10,7 @@ import os
 # ==============================
 load_dotenv()  
 api_key = os.getenv("API_KEY")
-
-if not api_key:
-    st.error("❌ API key not found. Please create a .env file with your API key.")
-else:
-    genai.configure(api_key=api_key)
+genai.configure(api_key=api_key)
 
  # Replace with your actual key
 
@@ -90,4 +86,5 @@ st.markdown(
     </div>
     """,
     unsafe_allow_html=True
+
 )
