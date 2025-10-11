@@ -30,7 +30,7 @@ st.markdown(
 # ==============================
 # 📝 User Input
 # ==============================
-news_text = st.text_area("Enter the news article you'd like to verify:", height=200)
+news_text = st.text_area("Enter the news article:", height=200)
 
 # ==============================
 # 🚀 Prediction Section
@@ -88,3 +88,4 @@ st.markdown(
     unsafe_allow_html=True
 
 )
+
